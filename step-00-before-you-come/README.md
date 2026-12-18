@@ -104,7 +104,7 @@ I'm setting up for a short course. In one sentence, tell me which app and model 
 
 Read both answers. Don't worry if an app is unsure about its own plan: in Step 01 you'll see why an AI can be wrong about facts, even about itself.
 
-**6. Get the practice files.** Full route: skip this; you get them with GitHub Desktop in Part B. Browser route: open [github.com/panaversity/ai-literacy-for-work](https://github.com/panaversity/ai-literacy-for-work), click the green **Code** button, then **Download ZIP**. Unzip it into your **Documents** folder. Inside, the `case` folder holds the practice files for **Inkwell Stationers**, the small business you work for throughout the bootcamp. Read [case/README.md](../case/README.md) now: it takes 3 minutes.
+**6. Get the practice files.** Full route: skip this; you get them with GitHub Desktop in Part B. Browser route: open [github.com/ziaukhan/ai-literacy-for-work](https://github.com/ziaukhan/ai-literacy-for-work), click the green **Code** button, then **Download ZIP**. Unzip it into your **Documents** folder. Inside, the `case` folder holds the practice files for **Inkwell Stationers**, the small business you work for throughout the bootcamp. Read [case/README.md](../case/README.md) now: it takes 3 minutes.
 
 ### Part B: the full AI Worker route (about 40 minutes)
 
@@ -114,8 +114,8 @@ Skip this part if you chose the browser route.
 
 1. **Create a free GitHub account** at [github.com/signup](https://github.com/signup), and enter the code it emails you.
 2. **Install GitHub Desktop** from [desktop.github.com](https://desktop.github.com/download/), open it and sign in with your GitHub account.
-3. **Fork the bootcamp.** Signed in on github.com, open [github.com/panaversity/ai-literacy-for-work](https://github.com/panaversity/ai-literacy-for-work), click **Fork**, keep the name and click **Create fork**. You now have `<your-username>/ai-literacy-for-work`.
-4. **Clone your fork.** In GitHub Desktop, choose **File**, then **Clone Repository**. On the **GitHub.com** tab, pick `<your-username>/ai-literacy-for-work` (yours, not `panaversity`'s), save it in your **Documents** folder and click **Clone**. If it asks how you'll use the fork, choose **For my own purposes**.
+3. **Fork the bootcamp.** Signed in on github.com, open [github.com/ziaukhan/ai-literacy-for-work](https://github.com/ziaukhan/ai-literacy-for-work), click **Fork**, keep the name and click **Create fork**. You now have `<your-username>/ai-literacy-for-work`.
+4. **Clone your fork.** In GitHub Desktop, choose **File**, then **Clone Repository**. On the **GitHub.com** tab, pick `<your-username>/ai-literacy-for-work` (yours, not `ziaukhan`'s), save it in your **Documents** folder and click **Clone**. If it asks how you'll use the fork, choose **For my own purposes**.
 
 You now have a folder `Documents/ai-literacy-for-work` on your laptop. Inside, the `case` folder holds the practice files for **Inkwell Stationers**, the small business you work for throughout the bootcamp. Read [case/README.md](../case/README.md) now: it takes 3 minutes.
 

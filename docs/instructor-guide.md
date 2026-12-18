@@ -60,20 +60,20 @@ Every block has a slide deck with **speaker notes on every slide**, in the [`sli
 - Press **N** to show the speaker notes under the slide.
 - Press **O** for an overview of every slide beside its notes, which a teacher can print and keep in hand.
 
-**Open them on the web, or from your clone.** Every deck is also online at [panaversity.github.io/ai-literacy-for-work/slides](https://panaversity.github.io/ai-literacy-for-work/slides/), so you can present from any browser without downloading anything. To work offline, open the `slides` folder of your clone and double-click a deck.
+**Open them on the web, or from your clone.** Every deck is also online at [ziaukhan.github.io/ai-literacy-for-work/slides](https://ziaukhan.github.io/ai-literacy-for-work/slides/), so you can present from any browser without downloading anything. To work offline, open the `slides` folder of your clone and double-click a deck.
 
 | Block | Deck | On the web |
 | --- | --- | --- |
-| Welcome and opening demonstration | [00: Welcome and the opening demonstration](../slides/00-welcome-and-opening-demo.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/00-welcome-and-opening-demo.html) |
-| Step 01 | [01: Why AI Sounds Right and Is Wrong](../slides/01-why-ai-sounds-right.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/01-why-ai-sounds-right.html) |
-| Step 02 | [02: Your First Whole Job](../slides/02-your-first-whole-job.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/02-your-first-whole-job.html) |
-| Step 03 | [03: Write a Brief and Run It Again](../slides/03-write-a-brief.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/03-write-a-brief.html) |
-| Step 04 | [04: Turn the Result into a Finished Document](../slides/04-finished-document.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/04-finished-document.html) |
-| Module 2 opening and Step 05 | [05: Check Before You Trust](../slides/05-check-before-you-trust.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/05-check-before-you-trust.html) |
-| Step 06 | [06: Your First AI Worker](../slides/06-your-first-ai-worker.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/06-your-first-ai-worker.html) |
-| Step 07 | [07: When AI Goes Wrong](../slides/07-when-ai-goes-wrong.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/07-when-ai-goes-wrong.html) |
-| Step 08 | [08: Your Final Job](../slides/08-final-job.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/08-final-job.html) |
-| Teaching it forward | [09: Teach It Forward](../slides/09-teach-it-forward.html) | [Open](https://panaversity.github.io/ai-literacy-for-work/slides/09-teach-it-forward.html) |
+| Welcome and opening demonstration | [00: Welcome and the opening demonstration](../slides/00-welcome-and-opening-demo.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/00-welcome-and-opening-demo.html) |
+| Step 01 | [01: Why AI Sounds Right and Is Wrong](../slides/01-why-ai-sounds-right.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/01-why-ai-sounds-right.html) |
+| Step 02 | [02: Your First Whole Job](../slides/02-your-first-whole-job.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/02-your-first-whole-job.html) |
+| Step 03 | [03: Write a Brief and Run It Again](../slides/03-write-a-brief.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/03-write-a-brief.html) |
+| Step 04 | [04: Turn the Result into a Finished Document](../slides/04-finished-document.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/04-finished-document.html) |
+| Module 2 opening and Step 05 | [05: Check Before You Trust](../slides/05-check-before-you-trust.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/05-check-before-you-trust.html) |
+| Step 06 | [06: Your First AI Worker](../slides/06-your-first-ai-worker.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/06-your-first-ai-worker.html) |
+| Step 07 | [07: When AI Goes Wrong](../slides/07-when-ai-goes-wrong.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/07-when-ai-goes-wrong.html) |
+| Step 08 | [08: Your Final Job](../slides/08-final-job.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/08-final-job.html) |
+| Teaching it forward | [09: Teach It Forward](../slides/09-teach-it-forward.html) | [Open](https://ziaukhan.github.io/ai-literacy-for-work/slides/09-teach-it-forward.html) |
 
 The slides follow the steps, and the step is always the source: if they ever disagree, follow the step.
 
@@ -160,7 +160,7 @@ For each step: the **say it** line to open with, what to **watch for** as you wa
 - **Say it:** "Setup at home, so our time together is for the work."
 - **Two routes.** The **browser route** (Part A only: both chat apps, training off, a notebook, the practice files from a ZIP, about 35 minutes) and the **full AI Worker route** (Part B adds GitHub Desktop, a fork and clone, and OpenCode, about 75 minutes). Both finish the bootcamp; nothing in the final job assessment depends on the route. Recommend the full route, never require it: absolute beginners, shared office laptops and very old laptops do better on the browser route.
 - **Watch for:** learners who arrive without Part A done. Note names in the welcome; fix them at the first break, not during it. A full-route learner whose Part B failed moves to the browser route for now.
-- **How to check:** everyone shows both chat apps signed in and the practice files open. Full route: OpenCode with `inkwell-desk` open and a reply from a free model, and GitHub Desktop showing their own fork (`<their-username>/ai-literacy-for-work`, not `panaversity`'s).
+- **How to check:** everyone shows both chat apps signed in and the practice files open. Full route: OpenCode with `inkwell-desk` open and a reply from a free model, and GitHub Desktop showing their own fork (`<their-username>/ai-literacy-for-work`, not `ziaukhan`'s).
 
 ### Step 01: Why AI Sounds Right and Is Wrong
 

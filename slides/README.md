@@ -11,11 +11,11 @@ One deck for each block of the bootcamp, with **speaker notes on every slide**: 
 - Press **N** to show the speaker notes under the slide.
 - Press **O** for an overview of every slide beside its notes, which a teacher can print and keep in hand.
 
-**Open them on the web, or from your clone.** Every deck is also online at [panaversity.github.io/ai-literacy-for-work/slides](https://panaversity.github.io/ai-literacy-for-work/slides/), so you can present from any browser without downloading anything. To work offline, open the `slides` folder of your clone and double-click a deck.
+**Open them on the web, or from your clone.** Every deck is also online at [ziaukhan.github.io/ai-literacy-for-work/slides](https://ziaukhan.github.io/ai-literacy-for-work/slides/), so you can present from any browser without downloading anything. To work offline, open the `slides` folder of your clone and double-click a deck.
 
 ### Step by step
 
-1. **Open a deck in your web browser:** from the [web link](https://panaversity.github.io/ai-literacy-for-work/slides/), or in your clone (GitHub Desktop: **Repository**, then **Show in Finder** or **Show in Explorer**), open the `slides` folder and double-click a file. It works offline: no internet, no account, no installs.
+1. **Open a deck in your web browser:** from the [web link](https://ziaukhan.github.io/ai-literacy-for-work/slides/), or in your clone (GitHub Desktop: **Repository**, then **Show in Finder** or **Show in Explorer**), open the `slides` folder and double-click a file. It works offline: no internet, no account, no installs.
 2. **Present.** Press **F** for full screen. **→** or **Space** moves forward, **←** back. Clicking the right of the slide moves forward too.
 3. **See your notes.** Press **N** to show the speaker notes under the slide; press it again to hide them. On a projector, use a second screen set to *extend*, keep the notes on your laptop, or print them (next item).
 4. **Prepare and print.** Press **O** for the overview: every slide, small, beside its notes. Print it (or save it as PDF) to read before you teach, or to keep beside you.

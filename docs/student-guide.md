@@ -93,7 +93,7 @@ You've finished the bootcamp when:
 1. Steps 00 to 08 are done, on either route, each with its **Done when** boxes ticked.
 2. Your **Step 08 job record** meets the standard on the [final job assessment](final-job-assessment.md): 70 points out of 100, with three must-haves: an independent check with real evidence, your finished deliverable (or a justified rejection with a recovery plan), and safe data. The [example job record](example-job-record.md) shows what a strong one looks like.
 
-**Then, recommended: teach it once.** Take someone new through the bootcamp ([Step 09](../step-09-teach-it-forward/README.md)), using the public [Instructor Guide](instructor-guide.md) and its [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser. It isn't required to finish, but it's how the bootcamp spreads, and teaching it is how you learn it properly.
+**Then, recommended: teach it once.** Take someone new through the bootcamp ([Step 09](../step-09-teach-it-forward/README.md)), using the public [Instructor Guide](instructor-guide.md) and its [slide decks](https://ziaukhan.github.io/ai-literacy-for-work/slides/), which open in any browser. It isn't required to finish, but it's how the bootcamp spreads, and teaching it is how you learn it properly.
 
 **Next: seven more bootcamps.** This bootcamp is the on-ramp. Start with *Put AI Workers to Work*, then choose a route: managers, builders, or founders and FDEs. The README lists all seven ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
 
